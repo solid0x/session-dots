@@ -1,0 +1,14 @@
+{
+  "name": "session-dots",
+  "owner": {
+    "name": "solid0x"
+  },
+  "plugins": [
+    {
+      "name": "session-dots",
+      "description": "A small floating widget showing which Claude Code sessions are working, done or waiting for you",
+      "source": "./"
+    }
+  ],
+  "description": "A small floating widget showing which Claude Code sessions are working, done or waiting for you"
+}

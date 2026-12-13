@@ -1,0 +1,11 @@
+{
+  "name": "session-dots",
+  "description": "A small floating widget showing which Claude Code sessions are working, done or waiting for you",
+  "version": "1.8.2",
+  "author": {
+    "name": "solid0x"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/solid0x/session-dots",
+  "repository": "https://github.com/solid0x/session-dots"
+}
